@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Shop POS Sales & Dynamic RFM Dashboard",
+  "description": "An executive business analyst dashboard with CSV uploading, interactive sales metrics, data quality reports, dynamic RFM customer segmentation, hourly trends, and store location analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
